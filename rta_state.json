@@ -1,12 +1,9 @@
 {
   "Bigshare": {
     "companies": [
-      "ANTALA INDUSTRIES LIMITED",
-      "CARVER ROBOWELD LIMITED",
-      "M K SONS FINE JEWELS LIMITED",
-      "SHELLZ INDIA LIMITED"
+      "MATANGI RUBBER LIMITED"
     ],
-    "last_checked": "2026-12-04T15:22:41.601847+05:30"
+    "last_checked": "2026-12-06T05:52:44.484074+05:30"
   },
   "Cameo": {
     "companies": [
@@ -37,7 +34,7 @@
       "UTKAL SPECIALITY INDUSTRIES INDIA LIMITED",
       "VEDANT POLY FABS LIMITED"
     ],
-    "last_checked": "2026-12-05T23:48:25.554091+05:30"
+    "last_checked": "2026-12-06T05:52:48.017002+05:30"
   },
   "Integrated Registry": {
     "companies": [
@@ -53,7 +50,7 @@
       "SOLVE PLASTIC PRODUCTS LIMITED",
       "STORAGE TECHNOLOGIES AND AUTOMATION LIMITED"
     ],
-    "last_checked": "2026-12-05T23:48:26.439744+05:30"
+    "last_checked": "2026-12-06T05:52:49.117999+05:30"
   },
   "KFin": {
     "companies": [
@@ -72,7 +69,7 @@
       "VAIBHAV VYAPAAR LIMITED",
       "ZETWERK MANUFACTURING BUSINESSES LIMITED"
     ],
-    "last_checked": "2026-12-04T15:22:40.667470+05:30"
+    "last_checked": "2026-12-06T05:52:42.087934+05:30"
   },
   "MUFG": {
     "companies": [
@@ -82,7 +79,7 @@
       "FOODLINK F&B HOLDINGS INDIA LIMITED - IPO",
       "VECTRAS ENPROCON LIMITED - IPO"
     ],
-    "last_checked": "2026-12-05T23:48:19.845860+05:30"
+    "last_checked": "2026-12-06T05:52:41.993515+05:30"
   },
   "Mudra": {
     "companies": [
@@ -90,7 +87,7 @@
       "G V ELECTRICALS LIMITED",
       "SHREEKRISHNA IMPEX VENTURES LIMITED"
     ],
-    "last_checked": "2026-12-05T23:48:24.149785+05:30"
+    "last_checked": "2026-12-06T05:52:45.753852+05:30"
   },
   "Purva Sharegistry": {
     "companies": [
@@ -137,6 +134,6 @@
       "SPECIALITY MEDICINES PRIVATE LIMITED",
       "WESTERN OVERSEAS STUDY ABROAD LIMITED"
     ],
-    "last_checked": "2026-12-05T23:48:23.355764+05:30"
+    "last_checked": "2026-12-06T05:52:44.901732+05:30"
   }
 }
