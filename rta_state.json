@@ -1,9 +1,11 @@
 {
   "Bigshare": {
     "companies": [
-      "MATANGI RUBBER LIMITED"
+      "CLOUD INTERIORS LIMITED",
+      "MATANGI RUBBER LIMITED",
+      "MONOMARK ENGINEERING (INDIA) LIMITED"
     ],
-    "last_checked": "2026-12-06T05:52:44.484074+05:30"
+    "last_checked": "2026-12-14T04:41:07.677392+05:30"
   },
   "Cameo": {
     "companies": [
@@ -34,7 +36,7 @@
       "UTKAL SPECIALITY INDUSTRIES INDIA LIMITED",
       "VEDANT POLY FABS LIMITED"
     ],
-    "last_checked": "2026-12-13T13:14:41.220400+05:30"
+    "last_checked": "2026-12-14T04:41:11.980466+05:30"
   },
   "Integrated Registry": {
     "companies": [
@@ -50,26 +52,18 @@
       "SOLVE PLASTIC PRODUCTS LIMITED",
       "STORAGE TECHNOLOGIES AND AUTOMATION LIMITED"
     ],
-    "last_checked": "2026-12-13T13:14:42.199603+05:30"
+    "last_checked": "2026-12-14T04:41:13.171554+05:30"
   },
   "KFin": {
     "companies": [
-      "AJWA PROJECTS LIMITED",
-      "BLS POLYMERS LIMITED",
-      "BOMBAY COATED AND SPECIAL STEELS LIMITED",
-      "FUSION CX LIMITED",
-      "HGS (INDIA) LIMITED",
-      "JIO PLATFORMS LIMITED",
-      "LIGHTHOUSE COMMUNITIES FOUNDATION ZCZP OCTOBER 2026",
+      "GUJARAT VICTORY FORGINGS LIMITED",
+      "INTEGRIS MEDTECH LIMITED",
       "MAHANADI COALFIELDS LIMITED",
-      "MAXWELL ENGINEERING SOLUTIONS LIMITED",
-      "MUTHOOT MERCANTILE LIMITED NOVEMBER 2026",
-      "SOLLFEGE SMART ELECTRONICS LIMITED",
-      "TONBO IMAGING INDIA LIMITED",
-      "VAIBHAV VYAPAAR LIMITED",
-      "ZETWERK MANUFACTURING BUSINESSES LIMITED"
+      "MEHTA HITECH INDUSTRIES LIMITED",
+      "MILESTONE GEARS LIMITED",
+      "MUTHOOT MERCANTILE LIMITED NOVEMBER 2026"
     ],
-    "last_checked": "2026-12-06T05:52:42.087934+05:30"
+    "last_checked": "2026-12-14T04:41:06.212596+05:30"
   },
   "MUFG": {
     "companies": [
@@ -85,7 +79,7 @@
       "VECTRAS ENPROCON LIMITED - IPO",
       "VISHWAS REFOILS & CONSUMER LIMITED - SME IPO"
     ],
-    "last_checked": "2026-12-13T13:14:35.374209+05:30"
+    "last_checked": "2026-12-14T04:41:05.372522+05:30"
   },
   "Mudra": {
     "companies": [
@@ -93,13 +87,13 @@
       "G V ELECTRICALS LIMITED",
       "SHREEKRISHNA IMPEX VENTURES LIMITED"
     ],
-    "last_checked": "2026-12-13T13:14:39.673071+05:30"
+    "last_checked": "2026-12-14T04:41:08.938775+05:30"
   },
   "Purva Sharegistry": {
     "companies": [
-      "CORE4 ENGINEERS PRIVATE LIMITED"
+      "MOTHER AGRI FOOD LTD"
     ],
-    "last_checked": "2026-11-25T11:05:52.961127+05:30"
+    "last_checked": "2026-12-14T04:41:11.116411+05:30"
   },
   "Skyline": {
     "companies": [
@@ -140,6 +134,6 @@
       "SPECIALITY MEDICINES PRIVATE LIMITED",
       "WESTERN OVERSEAS STUDY ABROAD LIMITED"
     ],
-    "last_checked": "2026-12-13T13:14:38.994866+05:30"
+    "last_checked": "2026-12-14T04:41:08.058253+05:30"
   }
 }
