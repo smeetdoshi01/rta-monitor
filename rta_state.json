@@ -2,10 +2,12 @@
   "Bigshare": {
     "companies": [
       "CLOUD INTERIORS LIMITED",
+      "GOVINDAH NUTRITION LIMITED",
       "MATANGI RUBBER LIMITED",
-      "MONOMARK ENGINEERING (INDIA) LIMITED"
+      "MONOMARK ENGINEERING (INDIA) LIMITED",
+      "SOBO FILMS HOLDING LIMITED"
     ],
-    "last_checked": "2026-12-14T04:41:07.677392+05:30"
+    "last_checked": "2026-12-18T01:28:12.764727+05:30"
   },
   "Cameo": {
     "companies": [
@@ -36,7 +38,7 @@
       "UTKAL SPECIALITY INDUSTRIES INDIA LIMITED",
       "VEDANT POLY FABS LIMITED"
     ],
-    "last_checked": "2026-12-17T21:02:32.397597+05:30"
+    "last_checked": "2026-12-18T01:28:16.377023+05:30"
   },
   "Integrated Registry": {
     "companies": [
@@ -52,7 +54,7 @@
       "SOLVE PLASTIC PRODUCTS LIMITED",
       "STORAGE TECHNOLOGIES AND AUTOMATION LIMITED"
     ],
-    "last_checked": "2026-12-17T21:02:33.427916+05:30"
+    "last_checked": "2026-12-18T01:28:17.529862+05:30"
   },
   "KFin": {
     "companies": [
@@ -61,9 +63,10 @@
       "MAHANADI COALFIELDS LIMITED",
       "MEHTA HITECH INDUSTRIES LIMITED",
       "MILESTONE GEARS LIMITED",
-      "MUTHOOT MERCANTILE LIMITED NOVEMBER 2026"
+      "MUTHOOT MERCANTILE LIMITED NOVEMBER 2026",
+      "VERITAS FINANCE LIMITED"
     ],
-    "last_checked": "2026-12-14T04:41:06.212596+05:30"
+    "last_checked": "2026-12-18T01:28:11.115351+05:30"
   },
   "MUFG": {
     "companies": [
@@ -74,7 +77,7 @@
       "SHREYAS FABTECH LIMITED - SME IPO",
       "SOCIAL WORTH TECHNOLOGIES LIMITED - IPO"
     ],
-    "last_checked": "2026-12-17T21:02:26.459539+05:30"
+    "last_checked": "2026-12-18T01:28:10.256086+05:30"
   },
   "Mudra": {
     "companies": [
@@ -82,13 +85,13 @@
       "G V ELECTRICALS LIMITED",
       "SHREEKRISHNA IMPEX VENTURES LIMITED"
     ],
-    "last_checked": "2026-12-17T21:02:30.880005+05:30"
+    "last_checked": "2026-12-18T01:28:14.007650+05:30"
   },
   "Purva Sharegistry": {
     "companies": [
       "MOTHER AGRI FOOD LTD"
     ],
-    "last_checked": "2026-12-14T04:41:11.116411+05:30"
+    "last_checked": "2026-12-18T01:28:15.472331+05:30"
   },
   "Skyline": {
     "companies": [
@@ -129,6 +132,6 @@
       "SPECIALITY MEDICINES PRIVATE LIMITED",
       "WESTERN OVERSEAS STUDY ABROAD LIMITED"
     ],
-    "last_checked": "2026-12-17T21:02:30.059832+05:30"
+    "last_checked": "2026-12-18T01:28:13.176662+05:30"
   }
 }
